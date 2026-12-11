@@ -78,12 +78,15 @@ parts:
       - libayatana-appindicator3-dev
       - librsvg2-dev
       - libasound2-dev
+      - libpulse-dev
+      - libopus-dev
       - libsoup-3.0-dev
       - jq
     stage-packages:
       - libasound2-data
       - libasound2-plugins
       - libpulse0
+      - libopus0
     override-pull: |
       craftctl default
 
